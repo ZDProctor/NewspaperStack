@@ -1,0 +1,43 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode/
+
+# Visual Studio Code workspace history
+.history/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Dotnet-specific files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Others
+*.DS_Store
+*.swp
+*.bak
+*.tmp
+*.orig
+
+# NuGet packages
+*.nupkg
+.nuget/
+packages/
